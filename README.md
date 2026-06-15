@@ -4,6 +4,8 @@
 
 Cadre Care (the evolution of CareSync AI) is a full-stack hospital intelligence platform built for the AI Innovation Hackathon. It combines real-time telemetry, predictive AI, and immersive 3D visuals so clinicians, IT teams, and administrators can operate from a single command center. The landing page now showcases a fully lit **FBX anatomical heart** alongside a rotating Human Body Twin to highlight affected organs based on risk.
 
+[!png](https://github.com/Reshmagvs/CadreCare_AI_Hackathon/blob/main/cadrecare.png)
+
 ## Why Cadre Care
 - Rotating 3D heart + human body built with React Three Fiber, Drei, and custom lighting rigs
 - Next.js 15 + TailwindCSS frontend featuring Framer Motion, GSAP, and medical-grade UI patterns
